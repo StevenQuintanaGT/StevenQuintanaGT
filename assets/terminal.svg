@@ -28,15 +28,15 @@ text{font:14px 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menl
 <text x="430" y="27" text-anchor="middle" fill="#94A3B8" style="font-size:12px;letter-spacing:.08em">steven@msquintana — zsh</text>
 <clipPath id="c0"><rect x="24" y="66" height="26"/></clipPath>
 <text class="l0" x="28" y="84" clip-path="url(#c0)" xml:space="preserve"><tspan fill="#A78BFA">steven</tspan><tspan fill="#94A3B8">@</tspan><tspan fill="#22D3EE">msquintana</tspan><tspan fill="#94A3B8">:~$ </tspan><tspan fill="#F8FAFC">whoami</tspan></text>
-<text class="l1" x="28" y="110" xml:space="preserve"><tspan fill="#F8FAFC">Steven Quintana</tspan><tspan fill="#94A3B8"> · Computer Technician · Systems Eng. coursework completed (UMG)</tspan></text>
+<text class="l1" x="28" y="110" xml:space="preserve"><tspan fill="#F8FAFC">Steven Quintana</tspan><tspan fill="#94A3B8"> · Information Systems Eng. (coursework completed) · UMG</tspan></text>
 <clipPath id="c2"><rect x="24" y="118" height="26"/></clipPath>
 <text class="l2" x="28" y="136" clip-path="url(#c2)" xml:space="preserve"><tspan fill="#A78BFA">steven</tspan><tspan fill="#94A3B8">@</tspan><tspan fill="#22D3EE">msquintana</tspan><tspan fill="#94A3B8">:~$ </tspan><tspan fill="#F8FAFC">cat focus.txt</tspan></text>
-<text class="l3" x="28" y="162" xml:space="preserve"><tspan fill="#34D399">[+] </tspan><tspan fill="#F8FAFC">Cybersecurity    </tspan><tspan fill="#34D399">[+] </tspan><tspan fill="#F8FAFC">Networking    </tspan><tspan fill="#34D399">[+] </tspan><tspan fill="#F8FAFC">Cloud</tspan></text>
+<text class="l3" x="28" y="162" xml:space="preserve"><tspan fill="#34D399">[+] </tspan><tspan fill="#F8FAFC">Cybersecurity    </tspan><tspan fill="#34D399">[+] </tspan><tspan fill="#F8FAFC">Cloud Infrastructure    </tspan><tspan fill="#34D399">[+] </tspan><tspan fill="#F8FAFC">Systems</tspan></text>
 <clipPath id="c4"><rect x="24" y="170" height="26"/></clipPath>
 <text class="l4" x="28" y="188" clip-path="url(#c4)" xml:space="preserve"><tspan fill="#A78BFA">steven</tspan><tspan fill="#94A3B8">@</tspan><tspan fill="#22D3EE">msquintana</tspan><tspan fill="#94A3B8">:~$ </tspan><tspan fill="#F8FAFC">./now.sh</tspan></text>
-<text class="l5" x="28" y="214" xml:space="preserve"><tspan fill="#22D3EE">› </tspan><tspan fill="#CBD5E1">Fortinet NSE 1 certified · Studying Cisco CCNA 1 (ITN)</tspan></text>
-<text class="l6" x="28" y="240" xml:space="preserve"><tspan fill="#22D3EE">› </tspan><tspan fill="#CBD5E1">Working with Linux, Nmap, Docker, AWS &amp; Cloudflare</tspan></text>
-<text class="l7" x="28" y="266" xml:space="preserve"><tspan fill="#A78BFA">› </tspan><tspan fill="#CBD5E1">Status: Open to roles in cybersecurity, networking &amp; cloud</tspan></text>
+<text class="l5" x="28" y="214" xml:space="preserve"><tspan fill="#22D3EE">› </tspan><tspan fill="#CBD5E1">Fortinet NSE 2 &amp; NSE 1 certified · Master&apos;s in InfoSec (2027)</tspan></text>
+<text class="l6" x="28" y="240" xml:space="preserve"><tspan fill="#22D3EE">› </tspan><tspan fill="#CBD5E1">Building on Cloudflare (Workers, Zero Trust), AWS, Linux &amp; Docker</tspan></text>
+<text class="l7" x="28" y="266" xml:space="preserve"><tspan fill="#A78BFA">› </tspan><tspan fill="#CBD5E1">Status: Open to IT roles in systems, cloud &amp; cybersecurity</tspan></text>
 <clipPath id="c8"><rect x="24" y="274" height="26"/></clipPath>
 <text class="l8" x="28" y="292" clip-path="url(#c8)" xml:space="preserve"><tspan fill="#A78BFA">steven</tspan><tspan fill="#94A3B8">@</tspan><tspan fill="#22D3EE">msquintana</tspan><tspan fill="#94A3B8">:~$ </tspan><tspan fill="#F8FAFC">echo $MOTTO</tspan></text>
 <text class="l9" x="28" y="318" xml:space="preserve"><tspan fill="#FBBF24">&quot;Confusion is part of the process.&quot;</tspan></text>
