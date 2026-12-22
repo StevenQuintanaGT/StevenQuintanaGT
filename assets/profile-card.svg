@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="248" viewBox="0 0 1200 248" role="img" aria-label="Profile and Technical Focus — Steven Quintana">
+  <defs>
+    <radialGradient id="p-glow" cx="50%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="248" rx="2" fill="#000000" />
+  <rect width="1200" height="248" rx="2" fill="url(#p-glow)" />
+  <rect x="0.5" y="0.5" width="1199" height="247" rx="2" fill="none" stroke="#26262C" />
+
+  <!-- Corner + marks -->
+  <g font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" fill="#585855">
+    <text x="14" y="20">+</text>
+    <text x="1186" y="20" text-anchor="end">+</text>
+    <text x="14" y="238">+</text>
+    <text x="1186" y="238" text-anchor="end">+</text>
+  </g>
+
+  <!-- Vertical column dividers -->
+  <line x1="420" y1="24" x2="420" y2="224" stroke="#26262C" />
+  <line x1="810" y1="24" x2="810" y2="224" stroke="#26262C" />
+
+  <!-- Column 1: Profile -->
+  <g transform="translate(36, 46)">
+    <text font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.5" letter-spacing="2" fill="#888885">01 / PROFILE</text>
+    <text y="34" font-family="'Newsreader', Georgia, Cambria, 'Times New Roman', serif" font-size="24" fill="#FFFFFF">Systems Engineering</text>
+    <text y="60" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" fill="#A6A6A2">Coursework completed · UMG (2022–2026)</text>
+    <text y="82" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" fill="#A6A6A2">Master's in InfoSec · Starting 2027</text>
+
+    <line x1="0" y1="104" x2="348" y2="104" stroke="#26262C" />
+    <text y="128" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" letter-spacing="1.4" fill="#EAEAE6">GUATEMALA · ES (NATIVE) · EN (TECH)</text>
+    <g transform="translate(0, 144)">
+      <rect width="262" height="24" rx="2" fill="#0C0C0D" stroke="#36363E" />
+      <circle cx="14" cy="12" r="2.6" fill="#FFFFFF" />
+      <text x="26" y="16" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10" letter-spacing="1.4" fill="#EAEAE6">OPEN TO CLOUD &amp; SECURITY ROLES</text>
+    </g>
+  </g>
+
+  <!-- Column 2: Cloud & Edge -->
+  <g transform="translate(454, 46)">
+    <text font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.5" letter-spacing="2" fill="#888885">02 / CLOUD &amp; ZERO TRUST</text>
+    <!-- Minimalist vector cloud/orbit icon -->
+    <g transform="translate(292, -6)" stroke="#EAEAE6" stroke-width="1" fill="none" opacity="0.7">
+      <circle cx="16" cy="16" r="14" stroke-dasharray="2 3" opacity="0.45" />
+      <circle cx="16" cy="16" r="6" />
+      <ellipse cx="16" cy="16" rx="18" ry="6" transform="rotate(-20 16 16)" />
+    </g>
+    <text y="34" font-family="'Newsreader', Georgia, Cambria, 'Times New Roman', serif" font-size="22" fill="#FFFFFF">Cloud Infrastructure</text>
+    <text y="60" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" fill="#A6A6A2">Edge deployments, DNS security &amp;</text>
+    <text y="80" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" fill="#A6A6A2">identity-gated Zero Trust access.</text>
+
+    <g transform="translate(0, 108)" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10" letter-spacing="1">
+      <rect x="0" y="0" width="96" height="22" rx="2" fill="#0C0C0D" stroke="#26262C" />
+      <text x="48" y="14.5" text-anchor="middle" fill="#EAEAE6">CLOUDFLARE</text>
+      <rect x="104" y="0" width="52" height="22" rx="2" fill="#0C0C0D" stroke="#26262C" />
+      <text x="130" y="14.5" text-anchor="middle" fill="#EAEAE6">AWS</text>
+      <rect x="164" y="0" width="94" height="22" rx="2" fill="#0C0C0D" stroke="#26262C" />
+      <text x="211" y="14.5" text-anchor="middle" fill="#EAEAE6">ZERO TRUST</text>
+
+      <rect x="0" y="30" width="84" height="22" rx="2" fill="#0C0C0D" stroke="#26262C" />
+      <text x="42" y="44.5" text-anchor="middle" fill="#A6A6A2">WORKERS</text>
+      <rect x="92" y="30" width="60" height="22" rx="2" fill="#0C0C0D" stroke="#26262C" />
+      <text x="122" y="44.5" text-anchor="middle" fill="#A6A6A2">PAGES</text>
+      <rect x="160" y="30" width="120" height="22" rx="2" fill="#0C0C0D" stroke="#26262C" />
+      <text x="220" y="44.5" text-anchor="middle" fill="#A6A6A2">DNS &amp; ROUTING</text>
+    </g>
+  </g>
+
+  <!-- Column 3: Security & Systems -->
+  <g transform="translate(844, 46)">
+    <text font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.5" letter-spacing="2" fill="#888885">03 / DEFENSIVE &amp; SYSTEMS</text>
+    <!-- Minimalist vector shield/grid icon -->
+    <g transform="translate(292, -6)" stroke="#EAEAE6" stroke-width="1" fill="none" opacity="0.7">
+      <path d="M16 3 L28 8 V16 C28 23 22 28 16 30 C10 28 4 23 4 16 V8 Z" />
+      <circle cx="16" cy="16" r="3" fill="#EAEAE6" />
+    </g>
+    <text y="34" font-family="'Newsreader', Georgia, Cambria, 'Times New Roman', serif" font-size="22" fill="#FFFFFF">Hardening &amp; Linux</text>
+    <text y="60" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" fill="#A6A6A2">Strict CSP/HSTS, network recon &amp;</text>
+    <text y="80" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" fill="#A6A6A2">reproducible Linux environments.</text>
+
+    <g transform="translate(0, 108)" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10" letter-spacing="1">
+      <rect x="0" y="0" width="66" height="22" rx="2" fill="#0C0C0D" stroke="#26262C" />
+      <text x="33" y="14.5" text-anchor="middle" fill="#EAEAE6">LINUX</text>
+      <rect x="74" y="0" width="62" height="22" rx="2" fill="#0C0C0D" stroke="#26262C" />
+      <text x="105" y="14.5" text-anchor="middle" fill="#EAEAE6">NMAP</text>
+      <rect x="144" y="0" width="96" height="22" rx="2" fill="#0C0C0D" stroke="#26262C" />
+      <text x="192" y="14.5" text-anchor="middle" fill="#EAEAE6">CSP / HSTS</text>
+
+      <rect x="0" y="30" width="76" height="22" rx="2" fill="#0C0C0D" stroke="#26262C" />
+      <text x="38" y="44.5" text-anchor="middle" fill="#A6A6A2">DOCKER</text>
+      <rect x="84" y="30" width="62" height="22" rx="2" fill="#0C0C0D" stroke="#26262C" />
+      <text x="115" y="44.5" text-anchor="middle" fill="#A6A6A2">BASH</text>
+      <rect x="154" y="30" width="128" height="22" rx="2" fill="#0C0C0D" stroke="#26262C" />
+      <text x="218" y="44.5" text-anchor="middle" fill="#A6A6A2">WINDOWS SERVER</text>
+    </g>
+  </g>
+</svg>

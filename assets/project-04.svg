@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="196" viewBox="0 0 580 196" role="img" aria-label="Arch Linux Environment (Dotfiles)">
+  <defs>
+    <radialGradient id="cg-p4" cx="90%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="580" height="196" rx="2" fill="#000000" />
+  <rect width="580" height="196" rx="2" fill="url(#cg-p4)" />
+  <rect x="0.5" y="0.5" width="579" height="195" rx="2" fill="none" stroke="#26262C" />
+  <line x1="1" y1="1.5" x2="579" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.08" />
+
+  <!-- Top row: index + minimalist vector schematic -->
+  <text x="28" y="34" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" letter-spacing="2" fill="#888885">04 · LINUX ARCHIVE</text>
+  <text x="556" y="22" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" fill="#585855">+</text>
+  <g transform="translate(508, 30)" stroke="#EAEAE6" stroke-width="1" fill="none" opacity="0.65"><rect x="4" y="6" width="28" height="24" rx="1.5"/><path d="M10 15 L15 19 L10 23"/><line x1="18" y1="23" x2="26" y2="23"/></g>
+
+  <!-- Title & 2-line description -->
+  <text x="28" y="72" font-family="'Newsreader', Georgia, Cambria, 'Times New Roman', serif" font-size="23" font-weight="400" fill="#FFFFFF">Arch Linux Environment (Dotfiles)</text>
+  <text x="28" y="100" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" fill="#A6A6A2">Reproducible Arch Linux workstation configurations and Bash bootstrap</text>
+  <text x="28" y="120" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" fill="#A6A6A2">scripts versioned in Git for deterministic clean-install restoration.</text>
+
+  <!-- Bottom tags & CTA -->
+  <rect x="28" y="146" width="94" height="22" rx="2" fill="#0C0C0D" stroke="#26262C" /><text x="75" y="160.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="9.5" letter-spacing="1.1" fill="#A6A6A2">ARCH LINUX</text><rect x="130" y="146" width="58" height="22" rx="2" fill="#0C0C0D" stroke="#26262C" /><text x="159" y="160.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="9.5" letter-spacing="1.1" fill="#A6A6A2">BASH</text><rect x="196" y="146" width="58" height="22" rx="2" fill="#0C0C0D" stroke="#26262C" /><text x="225" y="160.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="9.5" letter-spacing="1.1" fill="#A6A6A2">GIT</text>
+  <text x="552" y="161" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.5" letter-spacing="1.4" fill="#EAEAE6">VIEW REPO ↗</text>
+</svg>
