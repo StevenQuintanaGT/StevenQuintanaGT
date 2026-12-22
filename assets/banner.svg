@@ -1,60 +1,209 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Steven Quintana — Cybersecurity · Cloud">
-<title>Steven Quintana — Cybersecurity · Cloud</title>
-<defs>
-<linearGradient id="ribbon-v" x1="14" y1="11" x2="68" y2="60" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#C4B5FD"/><stop offset="52%" stop-color="#A78BFA"/><stop offset="100%" stop-color="#7C3AED"/></linearGradient>
-<linearGradient id="ribbon-c" x1="82" y1="85" x2="28" y2="36" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#67E8F9"/><stop offset="52%" stop-color="#22D3EE"/><stop offset="100%" stop-color="#0284C7"/></linearGradient>
-<radialGradient id="glowV" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 40) scale(520 300)"><stop stop-color="#7C3AED" stop-opacity=".36"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
-<radialGradient id="glowC" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1040 320) scale(520 300)"><stop stop-color="#0284C7" stop-opacity=".32"/><stop offset="1" stop-color="#0284C7" stop-opacity="0"/></radialGradient>
-<linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#22D3EE" stop-opacity="0"/><stop offset=".5" stop-color="#22D3EE" stop-opacity=".18"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient>
-<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#A78BFA"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
-<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#94A3B8" stroke-opacity=".06"/></pattern>
-<clipPath id="frame"><rect width="1200" height="340" rx="18"/></clipPath>
-</defs>
-<style>
-.gv{animation:pulse 6s ease-in-out infinite}
-.gc{animation:pulse 6s ease-in-out -3s infinite}
-@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
-.sv{animation:inL 1s cubic-bezier(.2,.8,.2,1) both}
-.sc{animation:inR 1s cubic-bezier(.2,.8,.2,1) .15s both}
-@keyframes inL{from{transform:translate(-40px,-40px);opacity:0}to{transform:none;opacity:1}}
-@keyframes inR{from{transform:translate(40px,40px);opacity:0}to{transform:none;opacity:1}}
-.nm{animation:up .9s ease-out .6s both}
-.sp{animation:up .9s ease-out 1s both}
-@keyframes up{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
-.bar{animation:grow 1.2s ease-out 1.3s both;transform-box:fill-box;transform-origin:left}
-@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-.scan{animation:scan 5s linear infinite}
-@keyframes scan{from{transform:translateY(-120px)}to{transform:translateY(360px)}}
-.ln{stroke-dasharray:600;animation:draw 3s ease-out both}
-.ln2{animation-delay:.4s}
-@keyframes draw{from{stroke-dashoffset:600}to{stroke-dashoffset:0}}
-.tag{font:500 13px 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;letter-spacing:.18em;fill:#94A3B8}
-.sub{font:600 15.5px 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;letter-spacing:.22em;fill:#94A3B8}
-.blink{animation:blink 1.1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-</style>
-<g clip-path="url(#frame)">
-<rect width="1200" height="340" fill="#070B14"/>
-<rect width="1200" height="340" fill="url(#grid)"/>
-<rect class="gv" width="1200" height="340" fill="url(#glowV)"/>
-<rect class="gc" width="1200" height="340" fill="url(#glowC)"/>
-<g fill="none" stroke="#A78BFA" stroke-opacity=".2">
-<path class="ln" d="M0 210L170 40H420"/><path class="ln ln2" d="M0 260L190 70H360"/></g>
-<g fill="none" stroke="#22D3EE" stroke-opacity=".18">
-<path class="ln" d="M1200 130L1030 300H780"/><path class="ln ln2" d="M1200 80L1010 270H840"/></g>
-<rect class="scan" y="0" width="1200" height="110" fill="url(#scan)"/>
-<text class="tag" x="40" y="44">MSQUINTANA.COM</text>
-<text class="tag" x="1160" y="44" text-anchor="end">GUATEMALA · GT</text>
-<g transform="translate(166 56) scale(1.22)">
-<g transform="translate(6.1 20.2) scale(1.35)">
-<g class="sv"><path fill="url(#ribbon-v)" d="M82 11L34 11L14 31L14 43L31 60L51 60L28 37L40 25L68 25Z"/></g>
-<g class="sc"><path fill="url(#ribbon-c)" d="M14 85L62 85L82 65L82 53L65 36L45 36L68 59L56 71L28 71Z"/></g>
-</g>
-<g class="nm"><path fill="#F8FAFC" fill-rule="nonzero" transform="translate(156 29)" d="M502,50.13C500.55,50.13 499.46,50.41 498.73,50.98 498,51.54 497.64,52.42 497.64,53.61 497.64,54.81 498.1,55.69 499.01,56.27 499.93,56.84 501.31,57.13 503.16,57.13 505.72,57.13 507.63,56.83 508.89,56.25 510.16,55.66 510.79,54.75 510.79,53.51L510.79,50.13 502,50.13z M423.46,50.13C422.01,50.13 420.92,50.41 420.19,50.98 419.46,51.54 419.1,52.42 419.1,53.61 419.1,54.81 419.56,55.69 420.47,56.27 421.39,56.84 422.77,57.13 424.62,57.13 427.18,57.13 429.09,56.83 430.35,56.25 431.62,55.66 432.25,54.75 432.25,53.51L432.25,50.13 423.46,50.13z M160.24,36.1C157.92,36.1 156.12,36.8 154.85,38.18 154.21,38.87 153.73,39.7 153.41,40.68L153,43.56 166.61,43.56 166.5,42.71C166.24,40.63 165.59,39 164.53,37.84 163.48,36.68 162.05,36.1 160.24,36.1z M87.75,36.1C85.43,36.1 83.63,36.8 82.35,38.18 81.72,38.87 81.24,39.7 80.92,40.68L80.51,43.56 94.11,43.56 94.01,42.71C93.75,40.63 93.09,39 92.04,37.84 90.98,36.68 89.55,36.1 87.75,36.1z M329.87,27.88L339.51,27.88 339.51,64.37 329.87,64.37 329.87,27.88z M290.36,27.88L299.99,27.88 299.99,50.06C299.99,51.82 300.49,53.18 301.49,54.16 302.48,55.13 303.88,55.62 305.69,55.62 307.49,55.62 308.88,55.12 309.85,54.12 310.83,53.13 311.31,51.7 311.31,49.85L311.31,27.88 320.91,27.88 320.91,64.37 311.31,64.37 311.31,58.84 310.54,60.41C310.01,61.22 309.35,61.99 308.59,62.72 307.05,64.17 305.07,64.9 302.63,64.9 298.71,64.9 295.69,63.63 293.56,61.1 291.42,58.57 290.36,55.01 290.36,50.41L290.36,27.88z M106.07,27.88L115.67,27.88 123.19,50.76 130.71,27.88 140.31,27.88 126.6,64.37 119.78,64.37 106.07,27.88z M504.46,27.35C509.24,27.35 512.95,28.53 515.59,30.9 518.22,33.27 519.54,36.61 519.54,40.92L519.54,64.37 510.79,64.37 510.79,60.91 509.66,62.24C508.56,63.15 507.21,63.81 505.6,64.25 504,64.68 502.34,64.9 500.63,64.9 496.74,64.9 493.82,63.97 491.88,62.12 489.93,60.27 488.96,57.43 488.96,53.61 488.96,49.98 490.04,47.27 492.21,45.47 494.38,43.68 497.63,42.78 501.97,42.78L510.79,42.78 510.79,41.24C510.79,39.55 510.23,38.25 509.12,37.33 508.01,36.42 506.41,35.96 504.32,35.96 502.96,35.96 501.61,36.18 500.28,36.61 498.94,37.05 497.76,37.67 496.73,38.49L490.75,32.62C492.23,30.96 494.15,29.66 496.53,28.74 498.91,27.81 501.56,27.35 504.46,27.35z M469.13,27.35C472.97,27.35 475.95,28.65 478.06,31.24 480.17,33.83 481.22,37.49 481.22,42.22L481.22,64.37 471.59,64.37 471.59,42.26C471.59,40.45 471.09,39.06 470.08,38.09 469.07,37.12 467.62,36.63 465.72,36.63 463.91,36.63 462.53,37.13 461.57,38.13 460.61,39.12 460.13,40.52 460.13,42.33L460.13,64.37 450.5,64.37 450.5,27.88 460.13,27.88 460.13,33.01 461.14,31.31C461.78,30.46 462.48,29.74 463.24,29.14 464.75,27.95 466.71,27.35 469.13,27.35z M425.92,27.35C430.7,27.35 434.41,28.53 437.05,30.9 439.68,33.27 441,36.61 441,40.92L441,64.37 432.25,64.37 432.25,60.91 431.12,62.24C430.02,63.15 428.67,63.81 427.06,64.25 425.46,64.68 423.8,64.9 422.09,64.9 418.2,64.9 415.28,63.97 413.34,62.12 411.39,60.27 410.42,57.43 410.42,53.61 410.42,49.98 411.5,47.27 413.67,45.47 415.84,43.68 419.09,42.78 423.43,42.78L432.25,42.78 432.25,41.24C432.25,39.55 431.69,38.25 430.58,37.33 429.47,36.42 427.87,35.96 425.78,35.96 424.42,35.96 423.07,36.18 421.74,36.61 420.4,37.05 419.22,37.67 418.19,38.49L412.21,32.62C413.69,30.96 415.61,29.66 417.99,28.74 420.37,27.81 423.02,27.35 425.92,27.35z M367.1,27.35C370.95,27.35 373.92,28.65 376.03,31.24 378.14,33.83 379.2,37.49 379.2,42.22L379.2,64.37 369.57,64.37 369.57,42.26C369.57,40.45 369.06,39.06 368.05,38.09 367.05,37.12 365.59,36.63 363.69,36.63 361.89,36.63 360.51,37.13 359.55,38.13 358.59,39.12 358.1,40.52 358.1,42.33L358.1,64.37 348.47,64.37 348.47,27.88 358.1,27.88 358.1,33.01 359.12,31.31C359.76,30.46 360.46,29.74 361.22,29.14 362.73,27.95 364.69,27.35 367.1,27.35z M202.46,27.35C206.31,27.35 209.29,28.65 211.39,31.24 213.5,33.83 214.56,37.49 214.56,42.22L214.56,64.37 204.93,64.37 204.93,42.26C204.93,40.45 204.42,39.06 203.41,38.09 202.41,37.12 200.95,36.63 199.05,36.63 197.25,36.63 195.87,37.13 194.91,38.13 193.95,39.12 193.46,40.52 193.46,42.33L193.46,64.37 183.83,64.37 183.83,27.88 193.46,27.88 193.46,33.01 194.48,31.31C195.12,30.46 195.82,29.74 196.58,29.14 198.09,27.95 200.05,27.35 202.46,27.35z M160.24,27.35C165.07,27.35 168.8,29.13 171.44,32.68 174.08,36.23 175.4,41.23 175.4,47.67L175.4,50.06 153.15,50.06 153.45,51.99C153.8,52.96 154.33,53.78 155.02,54.46 156.42,55.82 158.37,56.5 160.88,56.5 162.17,56.5 163.44,56.27 164.71,55.81 165.97,55.35 167.12,54.7 168.15,53.86L174.45,59.45C172.55,61.18 170.42,62.52 168.05,63.47 165.68,64.42 163.29,64.9 160.88,64.9 155.58,64.9 151.47,63.47 148.55,60.63 145.64,57.78 144.18,53.75 144.18,48.55L144.18,44.44C144.18,39 145.58,34.79 148.38,31.82 151.18,28.84 155.13,27.35 160.24,27.35z M87.75,27.35C92.58,27.35 96.31,29.13 98.95,32.68 101.58,36.23 102.9,41.23 102.9,47.67L102.9,50.06 80.65,50.06 80.96,51.99C81.31,52.96 81.83,53.78 82.53,54.46 83.92,55.82 85.88,56.5 88.38,56.5 89.67,56.5 90.95,56.27 92.22,55.81 93.48,55.35 94.63,54.7 95.66,53.86L101.95,59.45C100.05,61.18 97.92,62.52 95.55,63.47 93.19,64.42 90.8,64.9 88.38,64.9 83.09,64.9 78.98,63.47 76.06,60.63 73.14,57.78 71.68,53.75 71.68,48.55L71.68,44.44C71.68,39 73.08,34.79 75.89,31.82 78.69,28.84 82.64,27.35 87.75,27.35z M261.7,22.36C259.08,22.36 256.98,23.17 255.39,24.8 253.81,26.43 253.02,28.6 253.02,31.32L253.02,46.3C253.02,49.02 253.81,51.19 255.39,52.82 256.98,54.45 259.08,55.26 261.7,55.26 263.02,55.26 264.2,55.06 265.25,54.65L265.68,54.37 260.19,50.2 265.33,43.7 270.21,47.4 270.39,46.3 270.39,31.32C270.39,28.6 269.6,26.43 268.03,24.8 266.46,23.17 264.35,22.36 261.7,22.36z M389.64,17.26L399.27,17.26 399.27,27.88 403.74,27.88 403.74,36.1 399.27,36.1 399.27,52.49C399.27,53.35 399.45,54.03 399.8,54.53 400.15,55.02 400.67,55.26 401.35,55.26L403.74,55.26 403.74,64.55 398.89,64.55C395.65,64.55 393.3,63.71 391.84,62.05 390.37,60.39 389.64,58 389.64,54.88L389.64,36.1 385.88,36.1 385.88,27.88 389.64,27.88 389.64,17.26z M50.2,17.26L59.84,17.26 59.84,27.88 64.3,27.88 64.3,36.1 59.84,36.1 59.84,52.49C59.84,53.35 60.01,54.03 60.36,54.53 60.72,55.02 61.23,55.26 61.91,55.26L64.3,55.26 64.3,64.55 59.45,64.55C56.22,64.55 53.87,63.71 52.4,62.05 50.94,60.39 50.2,58 50.2,54.88L50.2,36.1 46.44,36.1 46.44,27.88 50.2,27.88 50.2,17.26z M329.87,13.25L339.51,13.25 339.51,22.89 329.87,22.89 329.87,13.25z M261.7,12.73C265.45,12.73 268.73,13.5 271.53,15.06 274.33,16.62 276.51,18.81 278.05,21.64 279.6,24.46 280.37,27.77 280.37,31.57L280.37,46.05C280.37,47.94,280.18,49.71,279.79,51.36L278.82,53.93 285.08,58.67 279.95,65.21 274,60.69 271.53,62.56C268.73,64.12 265.45,64.9 261.7,64.9 257.95,64.9 254.68,64.12 251.88,62.56 249.08,61 246.9,58.8 245.36,55.97 243.81,53.13 243.04,49.83 243.04,46.05L243.04,31.57C243.04,27.77 243.81,24.46 245.36,21.64 246.9,18.81 249.08,16.62 251.88,15.06 254.68,13.5 257.95,12.73 261.7,12.73z M23.73,12.73C26.5,12.73 29.31,13.19 32.17,14.11 35.03,15.04 37.69,16.36 40.15,18.07L36.07,26.23C34.1,24.84 32.04,23.78 29.9,23.04 27.76,22.31 25.7,21.94 23.73,21.94 20.78,21.94 18.49,22.42 16.87,23.4 15.26,24.37 14.45,25.73 14.45,27.49L14.45,27.53C14.45,29.17 14.93,30.41 15.89,31.25 16.85,32.1 18.11,32.72 19.65,33.13 21.2,33.54 22.86,33.92 24.64,34.28 26.61,34.65 28.57,35.11 30.52,35.66 32.46,36.22 34.24,37.01 35.86,38.04 37.48,39.07 38.77,40.49 39.73,42.29 40.69,44.1 41.17,46.44 41.17,49.32L41.17,49.39C41.17,54.32 39.47,58.13 36.07,60.84 32.67,63.54 27.88,64.9 21.69,64.9 19.25,64.9 16.87,64.65 14.54,64.16 12.21,63.67 10.02,62.95 7.98,62 5.94,61.05 4.1,59.91 2.46,58.57L6.93,50.62C8.89,52.24 11.17,53.49 13.75,54.37 16.32,55.25 18.97,55.69 21.69,55.69 24.83,55.69 27.27,55.15 29,54.09 30.74,53.02 31.61,51.51 31.61,49.57L31.61,49.53C31.61,48.06 31.17,46.93 30.3,46.14 29.44,45.36 28.29,44.78 26.88,44.4 25.46,44.03 23.92,43.71 22.25,43.45 20.26,43.15 18.25,42.77 16.21,42.31 14.17,41.85 12.29,41.13 10.58,40.13 8.87,39.13 7.49,37.71 6.45,35.86 5.41,34.01 4.89,31.53 4.89,28.44L4.89,28.41C4.89,23.41 6.53,19.55 9.81,16.82 13.09,14.09 17.73,12.73 23.73,12.73z"/></g>
-<g class="sp"><text class="sub" x="159" y="128">CYBERSECURITY <tspan fill="#A78BFA">·</tspan> CLOUD</text></g>
-</g>
-<rect class="bar" x="360" y="246" width="140" height="3" rx="1.5" fill="url(#bar)"/>
-<text class="tag" x="40" y="306">$ ./secure --cloud --systems --hardening<tspan class="blink" fill="#34D399"> █</tspan></text>
-</g>
-<rect x=".5" y=".5" width="1199" height="339" rx="18" fill="none" stroke="#24324B"/>
+  <title>Steven Quintana — Cybersecurity · Cloud</title>
+  <defs>
+    <radialGradient id="zenith" cx="68%" cy="0%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="bh-aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16" />
+      <stop offset="45%" stop-color="#EAEAE6" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="rule-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.10" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.10" />
+    </linearGradient>
+    <linearGradient id="disk-back" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#EAEAE6" stop-opacity="0.05" />
+      <stop offset="25%" stop-color="#EAEAE6" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.55" />
+      <stop offset="75%" stop-color="#EAEAE6" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#EAEAE6" stop-opacity="0.05" />
+    </linearGradient>
+    <linearGradient id="disk-front" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#EAEAE6" stop-opacity="0.05" />
+      <stop offset="18%" stop-color="#EAEAE6" stop-opacity="0.68" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.96" />
+      <stop offset="82%" stop-color="#FFFFFF" stop-opacity="0.86" />
+      <stop offset="100%" stop-color="#EAEAE6" stop-opacity="0.05" />
+    </linearGradient>
+    <linearGradient id="comet-tail" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="72%" stop-color="#EAEAE6" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.95" />
+    </linearGradient>
+    <filter id="glow-ring" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="glow-ribbon" x="-25%" y="-60%" width="150%" height="220%">
+      <feGaussianBlur stdDeviation="2.8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="frame">
+      <rect width="1200" height="340" rx="2" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace; }
+    .serif { font-family: 'Newsreader', Georgia, Cambria, 'Times New Roman', serif; }
+    .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    .dial { transform-origin: 960px 170px; animation: rot 120s linear infinite; }
+    .polar { animation: dashP 24s linear infinite; }
+    .stream { animation: flow 8.5s linear infinite; }
+    .stream2 { animation: flow 8.5s linear -4.25s infinite; }
+    .halo { animation: breathe 5.5s ease-in-out infinite; }
+    .dot { animation: pulse 3.2s ease-in-out infinite; }
+    .tw1 { animation: pulse 4.6s ease-in-out infinite; }
+    .tw2 { animation: pulse 5.8s ease-in-out -2.1s infinite; }
+    .comet { animation: shoot 9s linear infinite; }
+    @keyframes rot { to { transform: rotate(360deg); } }
+    @keyframes dashP { to { stroke-dashoffset: -48; } }
+    @keyframes flow {
+      0% { stroke-dashoffset: 118; opacity: 0; }
+      14% { opacity: 0.9; }
+      82% { opacity: 0.9; }
+      100% { stroke-dashoffset: -18; opacity: 0; }
+    }
+    @keyframes breathe { 0%,100% { opacity: 0.36; } 50% { opacity: 0.62; } }
+    @keyframes pulse { 0%,100% { opacity: 0.42; } 50% { opacity: 1; } }
+    @keyframes shoot {
+      0%, 72% { transform: translate(260px, -110px); opacity: 0; }
+      76% { opacity: 0.85; }
+      88% { transform: translate(-220px, 120px); opacity: 0; }
+      100% { transform: translate(-220px, 120px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .dial, .polar, .stream, .stream2, .halo, .dot, .tw1, .tw2, .comet { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <!-- Pitch-black deep space canvas -->
+    <rect width="1200" height="340" fill="#000000" />
+    <rect width="1200" height="340" fill="url(#zenith)" />
+
+    <!-- Subtle monochrome starfield -->
+    <g fill="#EAEAE6">
+      <circle cx="84" cy="78" r="0.9" opacity="0.35" />
+      <circle cx="212" cy="56" r="1.1" opacity="0.28" class="tw2" />
+      <circle cx="388" cy="68" r="0.8" opacity="0.32" />
+      <circle cx="548" cy="84" r="1.0" opacity="0.4" class="tw1" />
+      <circle cx="672" cy="58" r="0.8" opacity="0.26" />
+      <circle cx="748" cy="124" r="1.1" opacity="0.42" class="tw2" />
+      <circle cx="614" cy="244" r="0.9" opacity="0.3" />
+      <circle cx="468" cy="278" r="1.0" opacity="0.28" class="tw1" />
+      <circle cx="132" cy="272" r="0.9" opacity="0.35" />
+      <circle cx="722" cy="276" r="1.0" opacity="0.38" />
+      <circle cx="1138" cy="96" r="1.0" opacity="0.45" class="tw1" />
+      <circle cx="1152" cy="252" r="0.9" opacity="0.34" />
+    </g>
+
+    <!-- Occasional monochrome comet -->
+    <g class="comet">
+      <line x1="650" y1="62" x2="540" y2="116" stroke="url(#comet-tail)" stroke-width="1.25" stroke-linecap="round" />
+      <circle cx="540" cy="116" r="1.5" fill="#FFFFFF" />
+    </g>
+
+    <!-- Top star-chart header rule -->
+    <g>
+      <text class="mono" x="44" y="38" font-size="13" fill="#585855">+</text>
+      <rect x="64" y="33" width="906" height="1" fill="url(#rule-grad)" />
+      <text class="mono" x="984" y="38" font-size="11.5" letter-spacing="2.2" fill="#A6A6A2">MSQUINTANA.COM</text>
+      <rect x="1126" y="33" width="16" height="1" fill="#FFFFFF" fill-opacity="0.16" />
+      <text class="mono" x="1150" y="38" font-size="13" fill="#585855">+</text>
+    </g>
+
+    <!-- Left editorial typography -->
+    <g>
+      <!-- Telemetry pill -->
+      <rect x="64" y="88" width="298" height="26" rx="2" fill="#FFFFFF" fill-opacity="0.025" stroke="#FFFFFF" stroke-opacity="0.15" />
+      <circle class="dot" cx="80" cy="101" r="2.8" fill="#FFFFFF" />
+      <text class="mono" x="94" y="105" font-size="10.5" letter-spacing="1.9" fill="#A6A6A2">AVAILABLE · CYBERSECURITY &amp; CLOUD</text>
+
+      <!-- Name in editorial serif -->
+      <text class="serif" x="64" y="182" font-size="64" font-weight="400" letter-spacing="-1.2" fill="#EAEAE6">Steven Quintana</text>
+
+      <!-- Value proposition -->
+      <text class="sans" x="64" y="220" font-size="16.5" font-weight="400" fill="#A6A6A2">Systems Engineering · Cloud Architecture · Zero Trust · Defensive Security</text>
+      <text class="mono" x="64" y="252" font-size="11" letter-spacing="1.8" fill="#6E6E6A">GUATEMALA · CLOUDFLARE · AWS · LINUX · FORTINET NSE 2</text>
+    </g>
+
+    <!-- Right minimalist animated Black Hole (centered at 960, 170) -->
+    <g>
+      <circle cx="960" cy="170" r="118" fill="url(#bh-aura)" />
+
+      <!-- Crosshair axes -->
+      <g stroke="#888885" stroke-width="0.8" stroke-dasharray="1 6.5" stroke-linecap="round" opacity="0.22">
+        <line x1="960" y1="42" x2="960" y2="298" />
+        <line x1="832" y1="170" x2="1088" y2="170" />
+      </g>
+
+      <!-- Rotating dotted celestial dial -->
+      <g class="dial" fill="none">
+        <circle cx="960" cy="170" r="126" stroke="#888885" stroke-width="0.9" stroke-dasharray="1.1 6" stroke-linecap="round" opacity="0.34" />
+        <path d="M 856 142 A 108 108 0 0 1 936 65" stroke="#888885" stroke-width="0.9" stroke-dasharray="1.1 4.8" stroke-linecap="round" opacity="0.38" />
+        <g stroke="#888885" stroke-width="1" stroke-linecap="round" opacity="0.52">
+          <line x1="874" y1="84" x2="867" y2="77" />
+          <line x1="1046" y1="256" x2="1053" y2="263" />
+          <line x1="882" y1="248" x2="876" y2="254" />
+        </g>
+      </g>
+
+      <!-- Polar tilted orbit -->
+      <g transform="rotate(24 960 170)" fill="none">
+        <ellipse class="polar" cx="960" cy="170" rx="64" ry="114" stroke="#EAEAE6" stroke-width="0.85" stroke-dasharray="1.2 3.2" stroke-linecap="round" opacity="0.34" />
+      </g>
+
+      <!-- Accretion disk — back half -->
+      <g transform="rotate(-19 960 170)" fill="none">
+        <path d="M 836 170 A 124 28 0 0 1 1084 170" stroke="#888885" stroke-width="0.85" stroke-dasharray="2.2 4.8" opacity="0.32" />
+        <path d="M 848 170 A 112 23 0 0 1 1072 170" stroke="url(#disk-back)" stroke-width="4.5" stroke-linecap="round" filter="url(#glow-ribbon)" opacity="0.52" />
+        <path d="M 848 170 A 112 23 0 0 1 1072 170" stroke="url(#disk-back)" stroke-width="1.2" stroke-linecap="round" opacity="0.72" />
+        <path class="stream" d="M 848 170 A 112 23 0 0 1 1072 170" pathLength="100" stroke="#FFFFFF" stroke-width="1.6" stroke-dasharray="22 78" stroke-linecap="round" filter="url(#glow-ribbon)" opacity="0.65" />
+      </g>
+
+      <!-- Event Horizon core + double photon ring -->
+      <g fill="none">
+        <circle cx="960" cy="170" r="44" fill="#000000" />
+        <circle class="halo" cx="960" cy="170" r="45.5" stroke="#FFFFFF" stroke-width="3.6" opacity="0.45" filter="url(#glow-ring)" />
+        <circle cx="960" cy="170" r="45.5" stroke="#EAEAE6" stroke-width="1.25" opacity="0.92" />
+        <circle cx="960" cy="170" r="39.5" stroke="#EAEAE6" stroke-width="1" opacity="0.9" />
+        <circle cx="960" cy="170" r="38.8" fill="#000000" />
+      </g>
+
+      <!-- Accretion disk — front half -->
+      <g transform="rotate(-19 960 170)" fill="none">
+        <path d="M 1084 170 A 124 28 0 0 1 836 170" stroke="#888885" stroke-width="0.85" stroke-dasharray="2.2 4.8" opacity="0.42" />
+        <path d="M 1072 170 A 112 23 0 0 1 848 170" stroke="url(#disk-front)" stroke-width="6" stroke-linecap="round" filter="url(#glow-ribbon)" opacity="0.4" />
+        <path d="M 1072 170 A 112 23 0 0 1 848 170" stroke="url(#disk-front)" stroke-width="1.5" stroke-linecap="round" opacity="0.95" />
+        <path d="M 1058 170 A 98 18 0 0 1 862 170" stroke="url(#disk-front)" stroke-width="0.95" stroke-linecap="round" opacity="0.7" />
+        <path class="stream2" d="M 1072 170 A 112 23 0 0 1 848 170" pathLength="100" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="26 74" stroke-linecap="round" filter="url(#glow-ribbon)" opacity="0.92" />
+      </g>
+
+      <!-- 4-point celestial stars -->
+      <g fill="#EAEAE6">
+        <path class="tw1" d="M 880 86 L 881.2 90 L 885 91.2 L 881.2 92.4 L 880 96.4 L 878.8 92.4 L 875 91.2 L 878.8 90 Z" />
+        <path class="tw2" d="M 1044 74 L 1045.2 77.6 L 1048.8 78.8 L 1045.2 80 L 1044 83.6 L 1042.8 80 L 1039.2 78.8 L 1042.8 77.6 Z" fill="#FFFFFF" />
+        <path d="M 890 232 L 890.8 234.5 L 893.2 235.2 L 890.8 236 L 890 238.4 L 889.2 236 L 886.8 235.2 L 889.2 234.5 Z" opacity="0.8" />
+      </g>
+    </g>
+
+    <!-- Bottom star-chart rule -->
+    <g>
+      <text class="mono" x="44" y="311" font-size="13" fill="#585855">+</text>
+      <rect x="64" y="306" width="1076" height="1" fill="url(#rule-grad)" />
+      <text class="mono" x="1150" y="311" font-size="13" fill="#585855">+</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="2" fill="none" stroke="#26262C" />
 </svg>
