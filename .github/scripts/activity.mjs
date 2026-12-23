@@ -21,15 +21,15 @@ const themes = {
     area: "#EAEAE6",
   },
   light: {
-    bg: "#FAFAFA",
-    stroke: "#E4E4E7",
+    bg: "#F8F7F4",
+    stroke: "#E0DED8",
     title: "#09090B",
-    text: "#18181B",
-    muted: "#52525B",
-    subtle: "#A1A1AA",
+    text: "#141416",
+    muted: "#525250",
+    subtle: "#767570",
     accent: "#09090B",
-    accent2: "#27272A",
-    area: "#52525B",
+    accent2: "#2E2E30",
+    area: "#525250",
   },
 };
 

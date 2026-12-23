@@ -1,7 +1,11 @@
-<!-- Identidad msquintana · Atlas Técnico & Ligadura Editorial SQ · #000000 / #0C0C0D / #EAEAE6 / #A6A6A2 / #FFFFFF -->
+<!-- Identidad msquintana · Atlas Técnico & Ligadura Editorial SQ · Papel Cálido (#F8F7F4) & Observatorio (#000000) -->
 
 <a href="https://msquintana.com">
-  <img src="assets/banner.svg" alt="Steven Quintana — Cybersecurity · Cloud" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
+    <img src="assets/banner-light.svg" alt="Steven Quintana — Cybersecurity · Cloud" width="100%" />
+  </picture>
 </a>
 
 <br />
@@ -65,7 +69,11 @@ site: https://msquintana.com
   <tr>
     <td align="center" valign="top">
       <br />
-      <img src="https://skillicons.dev/icons?i=cloudflare,aws&theme=dark" alt="Cloudflare, AWS" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cloudflare,aws&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cloudflare,aws&theme=light" />
+        <img src="https://skillicons.dev/icons?i=cloudflare,aws&theme=light" alt="Cloudflare, AWS" />
+      </picture>
       <br /><br />
       Cloudflare Workers · Access · Pages<br />
       DNS · Email Routing · AWS Core<br />
@@ -73,7 +81,11 @@ site: https://msquintana.com
     </td>
     <td align="center" valign="top">
       <br />
-      <img src="https://skillicons.dev/icons?i=linux,arch,ubuntu,fedora,docker,bash&theme=dark&perline=3" alt="Linux, Arch, Ubuntu, Fedora, Docker, Bash" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux,arch,ubuntu,fedora,docker,bash&theme=dark&perline=3" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux,arch,ubuntu,fedora,docker,bash&theme=light&perline=3" />
+        <img src="https://skillicons.dev/icons?i=linux,arch,ubuntu,fedora,docker,bash&theme=light&perline=3" alt="Linux, Arch, Ubuntu, Fedora, Docker, Bash" />
+      </picture>
       <br /><br />
       Linux Hardening · Docker · Bash<br />
       Nmap · CSP / HSTS / COOP<br />
@@ -81,7 +93,11 @@ site: https://msquintana.com
     </td>
     <td align="center" valign="top">
       <br />
-      <img src="https://skillicons.dev/icons?i=git,github,astro,flutter,firebase,windows&theme=dark&perline=3" alt="Git, GitHub, Astro, Flutter, Firebase, Windows" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,astro,flutter,firebase,windows&theme=dark&perline=3" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,astro,flutter,firebase,windows&theme=light&perline=3" />
+        <img src="https://skillicons.dev/icons?i=git,github,astro,flutter,firebase,windows&theme=light&perline=3" alt="Git, GitHub, Astro, Flutter, Firebase, Windows" />
+      </picture>
       <br /><br />
       Git · GitHub Actions · Astro<br />
       Flutter · Firebase<br />
