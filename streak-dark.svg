@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="190" viewBox="0 0 540 190">
+  <rect x="0.5" y="0.5" width="539" height="189" rx="2" fill="#000000" stroke="#26262C"/>
+  <text x="12" y="18" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#585855">+</text>
+  <text x="528" y="18" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#585855">+</text>
+  <line x1="180" y1="30" x2="180" y2="162" stroke="#26262C"/>
+  <line x1="360" y1="30" x2="360" y2="162" stroke="#26262C"/>
+  
+    <text x="90" y="88" text-anchor="middle" font-family="Georgia, Cambria, 'Times New Roman', serif" font-size="32" font-weight="400" fill="#FFFFFF">273</text>
+    <text x="90" y="136" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" letter-spacing="1.4" fill="#EAEAE6">TOTAL</text>
+    <text x="90" y="158" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#A6A6A2">Jul 9, 2022 – Now</text>
+  <circle cx="270" cy="78" r="38" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="270" cy="78" r="33" fill="none" stroke="#26262C" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="270" y="88" text-anchor="middle" font-family="Georgia, Cambria, 'Times New Roman', serif" font-size="30" font-weight="400" fill="#FFFFFF">0</text>
+  <text x="270" y="138" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" letter-spacing="1.4" fill="#FFFFFF">CURRENT STREAK</text>
+  <text x="270" y="158" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#A6A6A2">No streak</text>
+  
+    <text x="450" y="88" text-anchor="middle" font-family="Georgia, Cambria, 'Times New Roman', serif" font-size="32" font-weight="400" fill="#FFFFFF">5</text>
+    <text x="450" y="136" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" letter-spacing="1.4" fill="#EAEAE6">LONGEST</text>
+    <text x="450" y="158" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#A6A6A2">Nov 19, 2026 – Nov 23, 2026</text>
+</svg>
